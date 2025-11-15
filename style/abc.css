@@ -1,0 +1,20 @@
+h1 {
+    font-size: 40px;
+    color: red;
+}
+
+td.title {
+    color: brown;
+}
+
+tr td.size-title {
+    font-size: 30px;
+}
+
+.size-title {
+    font-size: 60px !important;
+}
+
+#cv-title {
+    text-decoration: underline;
+}

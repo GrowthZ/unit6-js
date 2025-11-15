@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vn">
+    <head>
+        <meta charset="utf-8">
+        <title>Simple Form</title>
+        <!-- <link rel="stylesheet" href="style/abc.css"> -->
+    </head>
+    <style>
+        body{
+            background-color: rgba(127, 255, 212, 0.664);
+        }
+        form{
+            border: 1px solid;
+            text-align: center;
+            width: 480px;
+            margin: auto;
+            background-color: rgba(255, 166, 0, 0.534);
+        }
+        input, button{
+            display: block;
+            padding: 10px;
+            margin: auto;
+            margin-bottom: 20px;
+        }
+
+        button.login{
+            background-color: green;
+            color: white;
+            width: 200px;
+            border: none;
+            border-radius: 5px 15px ;
+        }
+    </style>
+    <body>
+        <!-- <form action="https://www.bing.com.vn/search" method="GET">
+
+            <input type="text" name="q">
+            <input type="submit" value="Tìm kiếm">
+        </form> -->
+        <form action="">
+            <h1>Đăng nhập</h1>
+            <input class="inputGroup" id="account" onchange="testInput()" type="text" placeholder="Tên đăng nhập">
+            <input class="inputGroup" type="text" placeholder="Mật khẩu">
+            <p onclick="test()" id="msg"></p>
+            <img id="img1" onclick="changeImg()" width="200px" src="https://s3-sgn09.fptcloud.com/codelearnstorage/Media/Default/Users/Khoaa/Image/dom_js/Capture.PNG" alt="">
+            <button type="button" onclick="wellcome()" id="loginBtn" class="login">Đăng nhập</button>
+        </form>
+
+        <script src="demo.js"></script> 
+    </body>
+
+</html>
